@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard | DoNhayVIP</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/dashboard.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- Header -->
+
+<div class="header">
+
+<div class="left">
+
+<img src="assets/logo.png">
+
+<div>
+
+<h2>DoNhayVIP</h2>
+
+<span id="welcomeUser">
+
+Xin chào...
+
+</span>
+
+</div>
+
+</div>
+
+<button class="btn-small" onclick="logout()">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Đăng xuất
+
+</button>
+
+</div>
+
+<!-- Dashboard -->
+
+<div class="grid">
+
+<div class="stat-card">
+
+<h4>
+
+<i class="fa-solid fa-key"></i>
+
+Key hiện tại
+
+</h4>
+
+<h1 id="userKey">
+
+VIP-XXXX
+
+</h1>
+
+</div>
+
+<div class="stat-card">
+
+<h4>
+
+<i class="fa-solid fa-calendar"></i>
+
+Ngày hết hạn
+
+</h4>
+
+<h1 id="expire">
+
+Đang tải...
+
+</h1>
+
+</div>
+
+<div class="stat-card">
+
+<h4>
+
+<i class="fa-solid fa-mobile-screen"></i>
+
+Thiết bị
+
+</h4>
+
+<h1 id="device">
+
+Android
+
+</h1>
+
+</div>
+
+</div>
+
+<!-- Chọn hãng -->
+
+<div class="card">
+
+<h3>
+
+<i class="fa-solid fa-mobile-screen-button"></i>
+
+Chọn hãng máy
+
+</h3>
+
+<select id="brand" class="input">
+
+<option>Apple</option>
+
+<option>Samsung</option>
+
+<option>Xiaomi</option>
+
+<option>Redmi</option>
+
+<option>POCO</option>
+
+<option>realme</option>
+
+<option>OPPO</option>
+
+<option>vivo</option>
+
+<option>OnePlus</option>
+
+<option>HONOR</option>
+
+<option>Huawei</option>
+
+<option>Google Pixel</option>
+
+<option>ASUS ROG</option>
+
+<option>iQOO</option>
+
+<option>Khác...</option>
+
+</select>
+
+</div>
+
+<!-- Tên máy -->
+
+<div class="card">
+
+<h3>
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+Tên thiết bị
+
+</h3>
+
+<input
+
+class="input"
+
+id="model"
+
+placeholder="Ví dụ: Redmi K80">
+
+</div>
+
+<!-- Chọn game -->
+
+<div class="card">
+
+<h3>
+
+<i class="fa-solid fa-gamepad"></i>
+
+Trò chơi
+
+</h3>
+
+<select id="game" class="input">
+
+<option>Free Fire</option>
+
+<option>Free Fire MAX</option>
+
+<option>PUBG Mobile</option>
+
+<option>Call Of Duty Mobile</option>
+
+<option>Blood Strike</option>
+
+<option>Delta Force</option>
+
+</select>
+
+</div>
+
+<!-- Nút -->
+
+<button
+
+class="btn"
+
+onclick="generateSensitivity()">
+
+<i class="fa-solid fa-wand-magic-sparkles"></i>
+
+TẠO ĐỘ NHẠY
+
+</button>
+
+<!-- Kết quả -->
+
+<div class="card">
+
+<h2>
+
+<i class="fa-solid fa-sliders"></i>
+
+Độ nhạy đề xuất
+
+</h2>
+
+<table>
+
+<tr>
+
+<th>Thông số</th>
+
+<th>Giá trị</th>
+
+</tr>
+
+<tr>
+
+<td>Nhìn xung quanh</td>
+
+<td id="look">0</td>
+
+</tr>
+
+<tr>
+
+<td>Red Dot</td>
+
+<td id="red">0</td>
+
+</tr>
+
+<tr>
+
+<td>2X Scope</td>
+
+<td id="x2">0</td>
+
+</tr>
+
+<tr>
+
+<td>4X Scope</td>
+
+<td id="x4">0</td>
+
+</tr>
+
+<tr>
+
+<td>AWM</td>
+
+<td id="awm">0</td>
+
+</tr>
+
+<tr>
+
+<td>Free Look</td>
+
+<td id="free">0</td>
+
+</tr>
+
+</table>
+
+</div>
+
+</div>
+
+<script type="module" src="firebase.js"></script>
+
+<script type="module" src="js/auth.js"></script>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+
+</html>

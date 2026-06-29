@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Quản lý thiết bị | DoNhayVIP</title>
+
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/admin.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="admin-layout">
+
+<!-- Sidebar -->
+
+<div class="sidebar">
+
+<div class="logo-box">
+
+<img src="../assets/logo.png">
+
+<h2>DoNhayVIP</h2>
+
+<p>ADMIN PANEL</p>
+
+</div>
+
+<ul>
+
+<li><a href="index.html"><i class="fa-solid fa-chart-line"></i> Dashboard</a></li>
+
+<li><a href="users.html"><i class="fa-solid fa-users"></i> Người dùng</a></li>
+
+<li><a href="keys.html"><i class="fa-solid fa-key"></i> Quản lý Key</a></li>
+
+<li class="active"><a href="devices.html"><i class="fa-solid fa-mobile-screen-button"></i> Thiết bị</a></li>
+
+<li><a href="statistics.html"><i class="fa-solid fa-chart-column"></i> Thống kê</a></li>
+
+<li><a href="settings.html"><i class="fa-solid fa-gear"></i> Cài đặt</a></li>
+
+<li><a href="#" onclick="logout()"><i class="fa-solid fa-right-from-bracket"></i> Đăng xuất</a></li>
+
+</ul>
+
+</div>
+
+<!-- Main -->
+
+<div class="main">
+
+<div class="header">
+
+<div>
+
+<h1><i class="fa-solid fa-mobile-screen-button"></i> Thiết bị</h1>
+
+<p>Quản lý thiết bị đã kích hoạt</p>
+
+</div>
+
+<button class="btn" onclick="refreshDevices()">
+
+<i class="fa-solid fa-rotate"></i>
+
+Làm mới
+
+</button>
+
+</div>
+
+<!-- Thống kê -->
+
+<div class="grid">
+
+<div class="stat-card">
+
+<h4>Tổng thiết bị</h4>
+
+<h1 id="totalDevices">0</h1>
+
+</div>
+
+<div class="stat-card">
+
+<h4>Đang Online</h4>
+
+<h1 id="onlineDevices">0</h1>
+
+</div>
+
+<div class="stat-card">
+
+<h4>Android</h4>
+
+<h1 id="androidCount">0</h1>
+
+</div>
+
+<div class="stat-card">
+
+<h4>iPhone</h4>
+
+<h1 id="iosCount">0</h1>
+
+</div>
+
+</div>
+
+<!-- Search -->
+
+<div class="card">
+
+<div class="search-box">
+
+<input
+id="searchDevice"
+class="input"
+placeholder="🔍 Tìm User / Device ID / Model">
+
+<button class="btn" onclick="searchDevice()">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+Tìm
+
+</button>
+
+</div>
+
+</div>
+
+<!-- Table -->
+
+<div class="card">
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>User</th>
+
+<th>Thiết bị</th>
+
+<th>Model</th>
+
+<th>Hệ điều hành</th>
+
+<th>Key</th>
+
+<th>Đăng nhập cuối</th>
+
+<th>Trạng thái</th>
+
+<th>Thao tác</th>
+
+</tr>
+
+</thead>
+
+<tbody id="deviceTable">
+
+<tr>
+
+<td colspan="8" style="text-align:center">
+
+Đang tải dữ liệu...
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</div>
+
+<script type="module" src="../firebase.js"></script>
+
+<script type="module" src="admin.js"></script>
+
+</body>
+
+</html>

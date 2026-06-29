@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng nhập | DoNhayVIP</title>
+
+    <link rel="stylesheet" href="css/login.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="login-box">
+
+    <div class="logo">
+        <img src="assets/logo.png" alt="Logo">
+    </div>
+
+    <div class="key-badge">
+        <span><i class="fa-solid fa-shield-halved"></i> VIP LOGIN</span>
+    </div>
+
+    <h1>DoNhayVIP</h1>
+
+    <p>Đăng nhập để sử dụng hệ thống</p>
+
+    <form id="loginForm">
+
+        <label>Email hoặc Username</label>
+
+        <input
+        type="text"
+        id="email"
+        class="input"
+        placeholder="Nhập Email hoặc Username"
+        required>
+
+        <label>Mật khẩu</label>
+
+        <div style="position:relative;">
+
+            <input
+            type="password"
+            id="password"
+            class="input"
+            placeholder="Nhập mật khẩu"
+            required>
+
+            <i id="togglePassword"
+            class="fa-solid fa-eye"
+            style="
+            position:absolute;
+            right:18px;
+            top:18px;
+            cursor:pointer;
+            color:#aaa;"></i>
+
+        </div>
+
+        <button class="btn" type="submit">
+
+            <i class="fa-solid fa-right-to-bracket"></i>
+
+            ĐĂNG NHẬP
+
+        </button>
+
+    </form>
+
+    <div class="link">
+
+        Chưa có tài khoản?
+
+        <a href="register.html">
+
+            Đăng ký ngay
+
+        </a>
+
+    </div>
+
+</div>
+
+<script src="firebase.js"></script>
+
+<script src="js/auth.js"></script>
+
+<script>
+
+const eye=document.getElementById("togglePassword");
+
+const pass=document.getElementById("password");
+
+eye.onclick=function(){
+
+if(pass.type==="password"){
+
+pass.type="text";
+
+eye.className="fa-solid fa-eye-slash";
+
+}else{
+
+pass.type="password";
+
+eye.className="fa-solid fa-eye";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
